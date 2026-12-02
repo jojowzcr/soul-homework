@@ -42,7 +42,8 @@ window.ASSIGNMENTS = [
       "正文自己写;AI 只用来讨论结构、核对引用位置和查格式。",
       "交稿前做三件事:匿名化人名/店名、查字数、按课程要求整理 Process Log 和 AI 声明。"
     ],
-    "captainNote": "根据 GENG5002 A1 的 Process Log 与提纲整理;具体措辞以你的提交稿为准。"
+    "captainNote": "根据 GENG5002 A1 的 Process Log 与提纲整理;具体措辞以你的提交稿为准。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3016407"
   },
   {
     "id": "htmg6097-r1",
@@ -89,7 +90,8 @@ window.ASSIGNMENTS = [
       "盲点不写「条理性差」这种表面缺点,写一个性格驱动的机制(例如先决定、再解释)。",
       "改进计划按 30/90/180 天拆,每条有动作、有指标、有复盘。"
     ],
-    "captainNote": "根据 HTMG6097 R1 的提纲与个人版提纲整理;具体例子已匿名化。"
+    "captainNote": "根据 HTMG6097 R1 的提纲与个人版提纲整理;具体例子已匿名化。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002571"
   },
   {
     "id": "swas6021-a1",
@@ -134,7 +136,8 @@ window.ASSIGNMENTS = [
       "每个观点都落到「对 UFH 意味着什么」,不写泛泛的云/AI 介绍。",
       "最后单独写挑战:硬件适配、长期数据、员工培训/心态,再收结论。"
     ],
-    "captainNote": "根据 SWAS6021 A1 的 Q1/Q2 成稿与原始 brief 还原,不是逐字过程日志。"
+    "captainNote": "根据 SWAS6021 A1 的 Q1/Q2 成稿与原始 brief 还原,不是逐字过程日志。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=2999634"
   },
   {
     "id": "swas6021-a2",
@@ -183,50 +186,8 @@ window.ASSIGNMENTS = [
       "Q3/Q4 主体自己写;AI 只用来查错、润色和排版。",
       "最后补 Process Log 和 AI 披露,再核对分项加总是否等于总量。"
     ],
-    "captainNote": "根据 SWAS6021 A2 提交稿里的 Process Log 与计算表整理。"
-  },
-  {
-    "id": "ples6015-rtar-a1",
-    "course": "FINA6335",
-    "short": "RTAF",
-    "title": "RTAF Assignment 1",
-    "due": "2026-12-05T23:59:00+08:00",
-    "status": "submitted",
-    "type": "可运行网页(老师课堂代码复现)",
-    "weight": "RTAF Assignment 1",
-    "source": "artifact",
-    "sourceNote": "来源:SOUL FINA6335 Assignment 1 + 老师课堂代码 + 复现记录 + RTAF-README(公开口径)",
-    "requirements": [
-      "任务:把老师课堂上的均线策略代码,复现成一个能当场演示的网页",
-      "交付物:可本地运行的分析网页、启动脚本、说明文档",
-      "按老师课堂要求提交;公开口径只描述作业复现流程"
-    ],
-    "approach": [
-      "整理 Colab 代码:清掉复制产生的不可见字符和全角标点",
-      "处理 yfinance 返回的双层列名,把 Series 和 DataFrame 对齐",
-      "用单文件 HTML + 本地 Python 数据服务,做出 K 线、MA20/50/250、均线交叉标注和区间切换",
-      "用无头浏览器逐项验证:能不能跑、交叉日期对不对、页面能不能演示"
-    ],
-    "pitfalls": [
-      "把「复现」写成「从零开发」,和实际不符",
-      "改掉老师的策略逻辑,导致交叉日期对不上",
-      "只做页面,没有逐项验证",
-      "交付缺启动脚本或说明文档"
-    ],
-    "checklist": [
-      "网页能打开、能输入代码",
-      "K 线 / MA20/50/250 / 交叉标注 / 区间切换正常",
-      "交叉日期与老师示例一致",
-      "启动脚本 + 说明文档齐全",
-      "按老师课堂要求提交"
-    ],
-    "captain": [
-      "任务:把老师课堂上的均线策略代码,复现成一个能当场演示的网页。",
-      "关键步骤:整理 Colab 代码,清掉复制产生的不可见字符和全角标点;处理 yfinance 返回的双层列名;用单文件 HTML 配合本地 Python 数据服务,做出 K 线、MA20/50/250、均线交叉标注和区间切换,并用无头浏览器逐项验证。",
-      "主要报错:SyntaxError(U+00A0 不换行空格、全角括号吞掉字符串结尾)和 ValueError: Operands are not aligned(MultiIndex 列名导致 Series 与 DataFrame 对不齐)。对应进行字符清理、补全引号、列名展平。",
-      "交付物:可本地运行的分析网页、启动脚本和一份说明文档,用于课堂演示与作业提交。"
-    ],
-    "captainNote": "公开口径,约 270 字;只描述作业复现流程。"
+    "captainNote": "根据 SWAS6021 A2 提交稿里的 Process Log 与计算表整理。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3008614"
   },
   {
     "id": "htmg6097-r2",
@@ -279,7 +240,8 @@ window.ASSIGNMENTS = [
       "30 天计划分三段:1–7 改 CV 成 motive version;8–21 找行业内专业人士聊;22–30 在 LinkedIn/社媒发布并收反馈。",
       "真实行动写 11/20 给新团队讲 Bitcoin insurance vs 普通货币保险,做了 demo toolkit,拿到反馈;挑战用 HERO 四要素回应。"
     ],
-    "captainNote": "根据你交的 Career Blueprint Report 2 PPT(11 页)逐页整理;具体措辞以你的原稿为准。"
+    "captainNote": "根据你交的 Career Blueprint Report 2 PPT(11 页)逐页整理;具体措辞以你的原稿为准。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002572"
   },
   {
     "id": "geng5002-ia2",
@@ -287,7 +249,7 @@ window.ASSIGNMENTS = [
     "short": "IA2",
     "title": "Individual Assignment 2 (Submission)",
     "due": "2026-12-04T23:59:00+08:00",
-    "status": "todo",
+    "status": "submitted",
     "type": "Turnitin submission · individual",
     "weight": "Individual Assignment 2",
     "source": "platform",
@@ -317,7 +279,52 @@ window.ASSIGNMENTS = [
       "文件名正确",
       "相似度 <10%",
       "cover sheet 签名"
-    ]
+    ],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3032415"
+  },
+  {
+    "id": "ples6015-rtar-a1",
+    "course": "FINA6335",
+    "short": "RTAF",
+    "title": "RTAF Assignment 1",
+    "due": "2026-12-05T23:59:00+08:00",
+    "status": "submitted",
+    "type": "可运行网页(老师课堂代码复现)",
+    "weight": "RTAF Assignment 1",
+    "source": "artifact",
+    "sourceNote": "来源:SOUL FINA6335 Assignment 1 + 老师课堂代码 + 复现记录 + RTAF-README(公开口径)",
+    "requirements": [
+      "任务:把老师课堂上的均线策略代码,复现成一个能当场演示的网页",
+      "交付物:可本地运行的分析网页、启动脚本、说明文档",
+      "按老师课堂要求提交;公开口径只描述作业复现流程"
+    ],
+    "approach": [
+      "整理 Colab 代码:清掉复制产生的不可见字符和全角标点",
+      "处理 yfinance 返回的双层列名,把 Series 和 DataFrame 对齐",
+      "用单文件 HTML + 本地 Python 数据服务,做出 K 线、MA20/50/250、均线交叉标注和区间切换",
+      "用无头浏览器逐项验证:能不能跑、交叉日期对不对、页面能不能演示"
+    ],
+    "pitfalls": [
+      "把「复现」写成「从零开发」,和实际不符",
+      "改掉老师的策略逻辑,导致交叉日期对不上",
+      "只做页面,没有逐项验证",
+      "交付缺启动脚本或说明文档"
+    ],
+    "checklist": [
+      "网页能打开、能输入代码",
+      "K 线 / MA20/50/250 / 交叉标注 / 区间切换正常",
+      "交叉日期与老师示例一致",
+      "启动脚本 + 说明文档齐全",
+      "按老师课堂要求提交"
+    ],
+    "captain": [
+      "任务:把老师课堂上的均线策略代码,复现成一个能当场演示的网页。",
+      "关键步骤:整理 Colab 代码,清掉复制产生的不可见字符和全角标点;处理 yfinance 返回的双层列名;用单文件 HTML 配合本地 Python 数据服务,做出 K 线、MA20/50/250、均线交叉标注和区间切换,并用无头浏览器逐项验证。",
+      "主要报错:SyntaxError(U+00A0 不换行空格、全角括号吞掉字符串结尾)和 ValueError: Operands are not aligned(MultiIndex 列名导致 Series 与 DataFrame 对不齐)。对应进行字符清理、补全引号、列名展平。",
+      "交付物:可本地运行的分析网页、启动脚本和一份说明文档,用于课堂演示与作业提交。"
+    ],
+    "captainNote": "公开口径,约 270 字;只描述作业复现流程。",
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3038771"
   },
   {
     "id": "swas6021-a3",
@@ -354,7 +361,8 @@ window.ASSIGNMENTS = [
       "每问约 400 词",
       "引用课程材料",
       "答辩提纲"
-    ]
+    ],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=2999653"
   },
   {
     "id": "fina6335-assignment-2",
@@ -362,7 +370,7 @@ window.ASSIGNMENTS = [
     "short": "A2",
     "title": "Assignment 2",
     "due": "2026-12-12T23:59:00+08:00",
-    "status": "todo",
+    "status": "submitted",
     "estimated": false,
     "type": "Individual assignment · 1,500 words",
     "weight": "100 marks",
@@ -396,7 +404,8 @@ window.ASSIGNMENTS = [
       "TerraUSD 案例有事实/来源",
       "Nova 三条 initiative 都有建议",
       "APA references; academic integrity"
-    ]
+    ],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3042879"
   },
   {
     "id": "geng5002-group-presentation-powerpoint-submission",
@@ -413,7 +422,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3042930"
   },
   {
     "id": "htmg6097-r3a",
@@ -429,7 +439,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002574"
   },
   {
     "id": "htmg6097-r3b",
@@ -445,7 +456,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002576"
   },
   {
     "id": "htmg6097-r3a-ai",
@@ -461,7 +473,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002597"
   },
   {
     "id": "htmg6097-r3b-ai",
@@ -477,7 +490,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002598"
   },
   {
     "id": "htmg6097-r4b",
@@ -493,7 +507,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002582"
   },
   {
     "id": "htmg6097-r4b-ai",
@@ -509,7 +524,42 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002600"
+  },
+  {
+    "id": "htmg6097-r4a",
+    "course": "HTMG6097",
+    "short": "R4A",
+    "title": "Report 4: Part A — Basic Financial Planning",
+    "due": "2026-12-31T23:59:00+08:00",
+    "status": "submitted",
+    "type": "作业说明待补",
+    "weight": "",
+    "source": "inferred",
+    "sourceNote": "仅 SOUL 标题与截止时间,未看过作业说明",
+    "requirements": [],
+    "approach": [],
+    "pitfalls": [],
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002578"
+  },
+  {
+    "id": "htmg6097-r4a-ai",
+    "course": "HTMG6097",
+    "short": "AI",
+    "title": "(AI Declaration Form) Report 4: Part A",
+    "due": "2026-12-31T23:59:00+08:00",
+    "status": "submitted",
+    "type": "AI 声明表(模板待核对)",
+    "weight": "",
+    "source": "inferred",
+    "sourceNote": "仅 SOUL 标题与截止时间,未看过作业说明",
+    "requirements": [],
+    "approach": [],
+    "pitfalls": [],
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002599"
   },
   {
     "id": "geng5002-individual-reflection-report-submission",
@@ -526,7 +576,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3042931"
   },
   {
     "id": "swas6021-a4",
@@ -564,7 +615,8 @@ window.ASSIGNMENTS = [
       "ESG/利益相关者/治理三块",
       "可执行建议 + 指标",
       "附录齐全"
-    ]
+    ],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3008617"
   },
   {
     "id": "htmg6097-video",
@@ -581,7 +633,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002603"
   },
   {
     "id": "htmg6097-r5a",
@@ -597,7 +650,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002584"
   },
   {
     "id": "htmg6097-r5b",
@@ -613,7 +667,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/turnitintooltwo/view.php?id=3002588"
   },
   {
     "id": "htmg6097-r5a-ai",
@@ -629,7 +684,8 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002601"
   },
   {
     "id": "htmg6097-r5b-ai",
@@ -645,6 +701,7 @@ window.ASSIGNMENTS = [
     "requirements": [],
     "approach": [],
     "pitfalls": [],
-    "checklist": []
+    "checklist": [],
+    "url": "https://soul2.hkuspace.hku.hk/mod/assign/view.php?id=3002602"
   }
 ];
